@@ -1,0 +1,6 @@
+{
+  "MODEL_URL": "http://127.0.0.1:11434/v1/chat/completions",
+  "MODEL": "qwen2.5:7b",
+  "ALLOW_EXTERNAL": "0",
+  "SOFFICE": "C:/Program Files/LibreOffice/program/soffice.exe"
+}

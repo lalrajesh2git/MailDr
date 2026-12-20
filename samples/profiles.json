@@ -1,0 +1,56 @@
+{
+  "files": {
+    "Agreement extract.pdf": "reference",
+    "Drawing register.xlsx": "reference",
+    "Contract letterhead.docx": "template",
+    "Technical letterhead.docx": "template",
+    "Approved style.eml": "style"
+  },
+  "rules": [
+    {
+      "match": "contracts@riverspan.example",
+      "name": "Contractor correspondence",
+      "projects": [
+        "demo"
+      ],
+      "tone": "Formal contractual reply. Use a short subject, record the clause, and qualify the response to the available evidence.",
+      "styles": [
+        "Approved style.eml"
+      ],
+      "template": "Contract letterhead.docx",
+      "salutation": "Dear Sir/Madam,",
+      "closing": "Yours faithfully,",
+      "signature": "Project Engineer\nFictional Canal Crossing",
+      "mode": "both",
+      "sample_intro": "With reference to your query, the relevant project records are set out below."
+    },
+    {
+      "match": "@designworks.example",
+      "name": "Structural consultant",
+      "projects": [
+        "demo"
+      ],
+      "tone": "Concise technical note. Organise by drawing number, revision and clarification sought.",
+      "styles": [],
+      "template": "Technical letterhead.docx",
+      "salutation": "Dear Design Team,",
+      "closing": "Regards,",
+      "signature": "Design Coordination\nFictional Canal Crossing",
+      "mode": "letter",
+      "sample_intro": "Drawing coordination — refer to the following records."
+    },
+    {
+      "match": "*",
+      "name": "Default project reply",
+      "projects": [
+        "demo"
+      ],
+      "tone": "Brief, professional office correspondence.",
+      "styles": [],
+      "salutation": "Dear Sir/Madam,",
+      "closing": "Regards,",
+      "signature": "Project Office",
+      "mode": "email"
+    }
+  ]
+}

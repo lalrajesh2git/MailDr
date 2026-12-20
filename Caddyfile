@@ -1,0 +1,6 @@
+{$MAILAGENT_DOMAIN} {
+    header Strict-Transport-Security "max-age=31536000"
+    reverse_proxy dashboard:8765 {
+        header_up X-MailDr-Client-IP {http.request.remote.host}
+    }
+}

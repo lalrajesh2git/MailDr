@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How it works | MailDr</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="how-page">
+<header>
+  <a class="brand" href="/signin">MailDr</a>
+  <nav class="how-nav" aria-label="Account">
+    <a class="button" href="/signin">Sign in</a>
+    <a class="button primary" href="/signin?signup=1">Request an invitation</a>
+  </nav>
+</header>
+<main class="how-main">
+  <section class="how-hero" aria-labelledby="how-title">
+    <div class="how-hero-copy">
+    <h1 id="how-title">From project email to review-ready reply</h1>
+    <p>MailDr drafts replies in your style using your project documents, templates, and rules. Review the citations and open items before deciding what to send.</p>
+    <a class="button primary" href="#sample">Try a sample</a>
+    </div>
+    <img class="how-hero-photo" src="/static/maildr-project.jpg" width="768" height="512" alt="Construction professional reviewing plans at a laptop">
+  </section>
+  <section class="how-steps" aria-label="The MailDr workflow">
+    <article class="card"><h2>Set up your project</h2><p>Add contracts, approvals, and specifications. Upload a letterhead or writing sample and approve sender addresses.</p></article>
+    <article class="card"><h2>Import an email</h2><p>Choose your project and import an email from an approved sender. Select an email reply or a formal letter.</p></article>
+    <article class="card"><h2>Review the draft</h2><p>Check citations, missing approvals, and deadlines. Edit the wording and decide when to send.</p></article>
+  </section>
+  <section class="how-demo" id="sample" aria-labelledby="demo-title">
+    <div class="how-demo-heading">
+      <div>
+        <h2 id="demo-title">Sample draft</h2>
+        <p><strong>Riverside Staff Housing Project</strong> · Contract GOV/MUM /12345</p>
+        <p class="quiet">An anonymized staging example showing the email, draft, and supporting clauses.</p>
+      </div>
+    </div>
+    <div class="how-demo-grid riverside-review">
+      <article class="card incoming-pane">
+        <h3>Incoming email</h3>
+        <div class="sample-workspace">
+          <p><strong>Subject</strong><br>Request for approval of Electrotherm CRS Fe 550D reinforcement steel</p>
+          <p><strong>From</strong> contracts@staging.example</p>
+          <p>Dear Project Engineer,</p>
+          <p>Please approve Electrotherm CRS Fe 550D as an additional source of reinforcement steel. Supply constraints could interrupt RCC work, so we request a decision at the earliest to begin procurement. We will submit the manufacturer’s certificates and offer the material for inspection before use.</p>
+          <p>Regards,<br>The Contractor</p>
+        </div>
+      </article>
+      <article class="card reply-pane">
+        <h3>Draft reply</h3>
+        <div class="sample-workspace">
+          <p>Dear Sir/Madam,</p>
+          <p>We note the urgency and potential impact on RCC works. Approval of Electrotherm CRS Fe 550D under Contract GOV/MUM /12345 remains pending. The agreement specifies Fe 550D TMT bars, but the Electrotherm entry does not expressly list CRS Fe 550D. <a href="#riverside-grade">Clause 8.3(A), pp. 167 and 169</a></p>
+          <p>Please provide any current written approval covering the exact contract, manufacturer, product and grade. Include the proposed plant and bar sizes, and provide the original manufacturer’s test certificate with each consignment. Offer each consignment for acceptance before incorporation. <a href="#riverside-testing">Clauses 8.4(a) and 8.18, pp. 170–171</a></p>
+          <p>Regards,<br>Project Team</p>
+        </div>
+      </article>
+      <article class="card evidence-pane">
+        <h3>Contract clauses</h3>
+        <p class="quiet">GOV/MUM /12345 · Source agreement excerpts</p>
+        <div class="sample-workspace">
+          <details id="riverside-grade" open>
+            <summary>Grade and manufacturer · pp. 167, 169</summary>
+            <p><strong>Page 167 · Clause 8.3(A)</strong><br>“TMT bars of grade FE-550D”</p>
+            <p><strong>Page 169 · Clause 8.3(A), item 18, serial 169(R)</strong><br>“Type of steel: TMT Bars of Gde Fe 500, Fe 500D, &amp; CRS (size 8-32mm).”</p>
+          </details>
+          <details id="riverside-testing" open>
+            <summary>Testing and acceptance · pp. 170–171</summary>
+            <p><strong>Page 170 · Clause 8.4(a)</strong><br>Original manufacturer’s test certificate and signed test sheet for each consignment.</p>
+            <p><strong>Page 171 · Clause 8.18</strong><br>Jointly signed acceptance form and GE acceptance before incorporation.</p>
+          </details>
+        </div>
+        <p class="flag"><strong>For sender review</strong><br>Written approval unverified. The request is urgent and gives no specific deadline.</p>
+      </article>
+    </div>
+  </section>
+</main>
+</body>
+</html>
